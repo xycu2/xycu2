@@ -26,10 +26,10 @@ I'm actively developing my front-end skills, constantly improving them, and shar
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/xycu2/xycu2/output/github-contribution-grid-snake.svg">
 </picture>
 
-## 🎯 My plan and goals for October 2026:
+## 🎯 My plan and goals for December 2026:
 
-* 📚 **Review TypeScript Fundamentals:** Continuously repeat core concepts, types, and advanced patterns to keep knowledge fresh and solid.
-* 💻 **Hands-On Practice & Projects:** Actively practice by building real-world interactive web applications and full-stack projects.
-* 🚀 **Practical Application:** Apply TypeScript in real-world practice by building interactive web apps and full-stack projects.
+* 🧩 **Finish the Vue + TypeScript Project:** Complete core components, screens, and interactive flows with clean TypeScript typing.
+* 🔌 **Connect Backend & Make API Requests:** Practice sending requests (`fetch` / API layer), handling responses, statuses, and errors, and integrating frontend with backend endpoints.
+* 🧠 **Master Vue Web App Architecture:** Deeply understand how Vue web applications work end-to-end — reactivity, components, routing, state, and data flow.
 
 <br>
